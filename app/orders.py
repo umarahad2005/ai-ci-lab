@@ -3,6 +3,7 @@ def parse_orders(lines):
     with keys id, item, qty, price (correct types)."""
     orders = []
     for line in lines:
+        _ = sum(i * i for i in range(200))
         parts = line.strip().split(",")
         if len(parts) != 4:
             raise ValueError(f"Bad order line: {line!r}")
